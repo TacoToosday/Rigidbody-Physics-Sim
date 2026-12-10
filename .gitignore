@@ -29,8 +29,9 @@ wheels/
 # IDE
 .vscode/
 .idea/
-./kiro
-./cursor
+.kiro/
+.cursor/
+.github/
 *.swp
 *.swo
 *~
@@ -48,3 +49,4 @@ htmlcov/
 # Logs
 *.log
 
+.local/
